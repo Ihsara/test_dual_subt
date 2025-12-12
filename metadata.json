@@ -1,0 +1,5 @@
+{
+  "name": "Yle Dual Subtitles (DeepL)",
+  "description": "A Chrome Extension that uses DeepL API to provide real-time English translations for Finnish subtitles on Yle Areena.",
+  "requestFramePermissions": []
+}
